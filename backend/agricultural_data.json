@@ -1,0 +1,92 @@
+{
+  "states": {
+    "Andhra Pradesh": {
+      "major_crops": ["Rice", "Cotton", "Sugarcane", "Tobacco", "Groundnut"],
+      "soil_types": ["Red soil", "Black soil", "Sandy soil"],
+      "climate": "Tropical wet and dry",
+      "annual_rainfall": 912
+    },
+    "Karnataka": {
+      "major_crops": ["Ragi", "Maize", "Pulses", "Coffee", "Sugarcane"],
+      "soil_types": ["Red soil", "Black soil", "Laterite soil"],
+      "climate": "Tropical savanna",
+      "annual_rainfall": 1248
+    },
+    "Tamil Nadu": {
+      "major_crops": ["Rice", "Sugarcane", "Groundnut", "Cotton", "Tea"],
+      "soil_types": ["Red soil", "Black soil", "Laterite soil"],
+      "climate": "Tropical wet and dry",
+      "annual_rainfall": 945
+    },
+    "Kerala": {
+      "major_crops": ["Rice", "Coconut", "Rubber", "Tea", "Coffee"],
+      "soil_types": ["Laterite soil", "Forest soil"],
+      "climate": "Tropical monsoon",
+      "annual_rainfall": 3055
+    },
+    "Maharashtra": {
+      "major_crops": ["Cotton", "Sugarcane", "Soybeans", "Groundnut", "Wheat"],
+      "soil_types": ["Black soil", "Red soil"],
+      "climate": "Tropical wet and dry",
+      "annual_rainfall": 1483
+    },
+    "Gujarat": {
+      "major_crops": ["Cotton", "Groundnut", "Wheat", "Bajra", "Sugarcane"],
+      "soil_types": ["Black soil", "Sandy soil"],
+      "climate": "Semi-arid",
+      "annual_rainfall": 681
+    },
+    "Punjab": {
+      "major_crops": ["Wheat", "Rice", "Cotton", "Sugarcane", "Maize"],
+      "soil_types": ["Alluvial soil"],
+      "climate": "Semi-arid",
+      "annual_rainfall": 649
+    }
+  },
+  "crops": {
+    "Rice": {
+      "n_range": [60, 120],
+      "p_range": [40, 80],
+      "k_range": [40, 80],
+      "temperature_range": [20, 35],
+      "rainfall_range": [100, 200],
+      "ph_range": [5.5, 6.5],
+      "humidity_range": [60, 90],
+      "season": ["Kharif", "Rabi"],
+      "duration_days": 120
+    },
+    "Wheat": {
+      "n_range": [100, 150],
+      "p_range": [50, 100],
+      "k_range": [50, 100],
+      "temperature_range": [15, 25],
+      "rainfall_range": [75, 100],
+      "ph_range": [6.0, 7.0],
+      "humidity_range": [50, 70],
+      "season": ["Rabi"],
+      "duration_days": 140
+    },
+    "Cotton": {
+      "n_range": [50, 120],
+      "p_range": [30, 60],
+      "k_range": [50, 80],
+      "temperature_range": [20, 30],
+      "rainfall_range": [60, 110],
+      "ph_range": [5.5, 8.0],
+      "humidity_range": [50, 80],
+      "season": ["Kharif"],
+      "duration_days": 160
+    },
+    "Sugarcane": {
+      "n_range": [150, 200],
+      "p_range": [60, 100],
+      "k_range": [40, 80],
+      "temperature_range": [20, 35],
+      "rainfall_range": [150, 250],
+      "ph_range": [6.0, 7.5],
+      "humidity_range": [70, 90],
+      "season": ["Year-round"],
+      "duration_days": 365
+    }
+  }
+}

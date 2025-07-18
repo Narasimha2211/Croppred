@@ -1,0 +1,77 @@
+{
+  "Rice": {
+    "tips": [
+      "Maintain standing water of 2-5cm during critical growth stages",
+      "Regular weeding is essential in the first 40 days",
+      "Monitor for leaf folder and stem borer",
+      "Apply nitrogen fertilizer in 3-4 split doses"
+    ],
+    "requirements": {
+      "temperature": "20-30°C",
+      "rainfall": "100-200mm",
+      "soil_type": "Clay loam",
+      "ph": "5.5-6.5",
+      "water": "High"
+    }
+  },
+  "Cotton": {
+    "tips": [
+      "Ensure proper spacing between plants (60-90 cm)",
+      "Regular monitoring for bollworms",
+      "Remove weeds before flowering stage",
+      "Apply growth regulators if needed"
+    ],
+    "requirements": {
+      "temperature": "25-35°C",
+      "rainfall": "60-100mm",
+      "soil_type": "Well-drained loamy",
+      "ph": "6.0-7.5",
+      "water": "Moderate"
+    }
+  },
+  "Wheat": {
+    "tips": [
+      "Sow seeds at proper depth (5-6 cm)",
+      "First irrigation is crucial at crown root initiation",
+      "Control weeds in early stages",
+      "Monitor for rust and smut diseases"
+    ],
+    "requirements": {
+      "temperature": "15-25°C",
+      "rainfall": "40-110mm",
+      "soil_type": "Loam to clay loam",
+      "ph": "6.0-7.5",
+      "water": "Moderate"
+    }
+  },
+  "Sugarcane": {
+    "tips": [
+      "Use disease-free setts for planting",
+      "Maintain proper row spacing",
+      "Regular earthing up is important",
+      "Monitor for borers and pyrilla"
+    ],
+    "requirements": {
+      "temperature": "20-35°C",
+      "rainfall": "150-250mm",
+      "soil_type": "Deep rich loamy",
+      "ph": "6.5-7.5",
+      "water": "High"
+    }
+  },
+  "Maize": {
+    "tips": [
+      "Ensure proper seed rate and spacing",
+      "Maintain soil moisture during tasseling",
+      "Control fall armyworm infestation",
+      "Apply balanced NPK fertilization"
+    ],
+    "requirements": {
+      "temperature": "20-30°C",
+      "rainfall": "50-100mm",
+      "soil_type": "Well-drained loam",
+      "ph": "5.5-7.0",
+      "water": "Moderate"
+    }
+  }
+}

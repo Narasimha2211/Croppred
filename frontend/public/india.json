@@ -1,0 +1,70 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Andhra Pradesh",
+        "id": "AP",
+        "capital": "Amaravati",
+        "mainCrops": ["Rice", "Cotton", "Sugarcane"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[83.2, 13.5], [84.8, 14.3], [84.2, 15.8], [83.4, 17.2], [82.2, 18.1], [80.8, 17.8], [79.5, 16.2], [78.8, 14.8], [79.2, 13.9], [80.1, 13.6], [81.5, 13.4], [83.2, 13.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karnataka",
+        "id": "KA",
+        "capital": "Bengaluru",
+        "mainCrops": ["Ragi", "Coffee", "Jowar"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[74.1, 12.8], [75.8, 12.5], [77.2, 13.2], [77.8, 14.5], [77.5, 15.8], [76.8, 16.9], [75.9, 17.2], [74.8, 17.1], [74.2, 16.2], [74.0, 14.8], [74.1, 12.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tamil Nadu",
+        "id": "TN",
+        "capital": "Chennai",
+        "mainCrops": ["Rice", "Sugarcane", "Groundnut"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.5, 8.2], [78.9, 8.4], [79.8, 9.2], [79.9, 10.8], [80.2, 13.1], [80.0, 14.5], [78.8, 13.8], [77.9, 12.9], [77.2, 11.5], [77.5, 8.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kerala",
+        "id": "KL",
+        "capital": "Thiruvananthapuram",
+        "mainCrops": ["Rice", "Coconut", "Rubber"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[75.2, 8.4], [76.8, 8.3], [77.4, 9.5], [76.9, 11.2], [75.8, 12.4], [74.9, 12.2], [75.2, 8.4]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maharashtra",
+        "id": "MH",
+        "capital": "Mumbai",
+        "mainCrops": ["Cotton", "Sugarcane", "Soybean"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[72.8, 16.2], [74.2, 16.5], [76.5, 17.2], [78.8, 17.8], [79.5, 19.2], [79.2, 20.8], [77.8, 21.5], [75.9, 21.2], [74.2, 20.8], [72.8, 19.5], [72.8, 16.2]]]
+      }
+    }
+  ]
+}

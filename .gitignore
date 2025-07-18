@@ -1,0 +1,6 @@
+node_modules
+# Virtual Environment
+venv/
+env/
+ENV/
+backend/venv/
