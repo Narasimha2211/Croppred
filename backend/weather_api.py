@@ -1,10 +1,17 @@
+import os
 import requests
 from typing import Dict, Any
 import logging
 from fastapi import HTTPException
 
 # Weather API configuration
-OPENWEATHER_API_KEY = "80de2f67c704d9dd6e16429e1675d303"
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
+OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY", "")
 OPENWEATHER_BASE_URL = "http://api.openweathermap.org/data/2.5"
 
 logging.basicConfig(level=logging.INFO)
