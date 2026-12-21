@@ -113,6 +113,15 @@ CropPred/
 - Python 3.8+
 - Git
 
+### **Environment Variables**
+API keys are read from `.env` files, which are gitignored and never committed.
+```bash
+cp backend/.env.example backend/.env     # set SECRET_KEY and OPENWEATHER_API_KEY
+cp frontend/.env.example frontend/.env   # set REACT_APP_OPENWEATHER_API_KEY
+python -c "import secrets; print(secrets.token_hex(32))"   # generates a SECRET_KEY
+```
+Get an OpenWeatherMap key at https://home.openweathermap.org/api_keys.
+
 ### **Frontend Setup**
 ```bash
 cd frontend
