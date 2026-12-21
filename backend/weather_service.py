@@ -1,13 +1,20 @@
+import os
 import requests
 import logging
 from typing import Dict, Optional
 from datetime import datetime
 
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
 logger = logging.getLogger(__name__)
 
 class WeatherService:
     def __init__(self):
-        self.api_key = "80de2f67c704d9dd6e16429e1675d303"
+        self.api_key = os.getenv("OPENWEATHER_API_KEY", "")
         self.base_url = "https://api.openweathermap.org/data/2.5"
         
     def get_weather_data(self, city: str) -> Dict:

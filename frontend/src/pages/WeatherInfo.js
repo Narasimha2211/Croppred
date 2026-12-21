@@ -12,8 +12,8 @@ const WeatherInfo = () => {
   const [showDropdown, setShowDropdown] = useState(false);
   const [filteredCities, setFilteredCities] = useState([]);
 
-  // Your OpenWeatherMap API key
-  const API_KEY = '80de2f67c704d9dd6e16429e1675d303';
+  // OpenWeatherMap API key, set REACT_APP_OPENWEATHER_API_KEY in frontend/.env
+  const API_KEY = process.env.REACT_APP_OPENWEATHER_API_KEY;
   const BASE_URL = 'https://api.openweathermap.org/data/2.5/weather';
 
   // Comprehensive list of Indian cities - using useMemo to prevent re-creation

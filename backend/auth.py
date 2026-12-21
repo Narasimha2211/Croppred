@@ -1,3 +1,6 @@
+import os
+import secrets
+import logging
 from datetime import datetime, timedelta
 from typing import Optional
 from jose import JWTError, jwt
@@ -8,7 +11,18 @@ from sqlalchemy.orm import Session
 from database import User, get_db
 
 # Security configurations
-SECRET_KEY = "09d25e094faa6ca2556c818166b7a9563b93f7099f6f0f4caa6cf63b88e8d3e7"
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
+SECRET_KEY = os.getenv("SECRET_KEY")
+if not SECRET_KEY:
+    # No key configured: use a random one so nothing insecure is ever hardcoded.
+    # Tokens will stop working after a restart; set SECRET_KEY in .env to persist them.
+    SECRET_KEY = secrets.token_hex(32)
+    logging.getLogger(__name__).warning("SECRET_KEY not set; using a temporary random key")
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 

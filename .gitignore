@@ -4,3 +4,16 @@ venv/
 env/
 ENV/
 backend/venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_*
+desktop
+desktop.pub
+
+# OS files
+.DS_Store
